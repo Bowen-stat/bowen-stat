@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Bowen Zhou"
+  site-url: "https://bowen-stat.github.io/"
 
   navbar:
     background: "#203A52"
