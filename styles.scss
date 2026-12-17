@@ -1,0 +1,132 @@
+/*-- scss:defaults --*/
+
+// Colors
+$body-bg: #F8F9FB;
+$body-color: #334155;
+$primary: #203A52;
+$secondary: #64748B;
+$link-color: #356B91;
+$link-hover-color: #203A52;
+
+$navbar-bg: #203A52;
+$navbar-fg: #FFFFFF;
+$navbar-hl: #E3C99C;
+
+// Fonts
+$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: Georgia, "Times New Roman", serif;
+
+$font-size-base: 1.05rem;
+$headings-color: #203A52;
+$headings-font-weight: 600;
+$line-height-base: 1.8;
+
+
+/*-- scss:rules --*/
+
+// Navigation bar
+.navbar {
+  padding-top: 14px;
+  padding-bottom: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+  font-size: 0.98rem;
+  margin-left: 12px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #E3C99C !important;
+}
+
+// Main content
+main {
+  max-width: 1150px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 35px;
+  padding-bottom: 50px;
+}
+
+// Headings
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 1.65rem;
+  margin-top: 35px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #B49B70;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+// Hyperlinks
+a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+// Profile image
+.about-image {
+  object-fit: cover;
+  border: 5px solid #FFFFFF;
+  box-shadow: 0 4px 18px rgba(32, 58, 82, 0.14);
+}
+
+// Profile links
+.about-link {
+  border-radius: 5px !important;
+  transition: all 0.2s ease;
+}
+
+.about-link:hover {
+  background-color: #203A52 !important;
+  color: #FFFFFF !important;
+  text-decoration: none;
+}
+
+// Publication cards
+.publication {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-left: 4px solid #B49B70;
+  border-radius: 6px;
+  padding: 18px 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.publication:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+// News section
+.news {
+  background-color: #EEF3F7;
+  border-left: 4px solid #356B91;
+  border-radius: 5px;
+  padding: 18px 22px;
+  margin-top: 20px;
+}
+
+// Footer
+.nav-footer {
+  font-size: 0.85rem;
+}

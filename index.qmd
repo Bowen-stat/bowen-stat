@@ -1,0 +1,57 @@
+---
+title: "Bowen Zhou"
+image: images/profile.jpg
+
+about:
+  template: trestles
+  image-shape: round
+  image-width: 16em
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:580001@nau.edu.cn"
+    - icon: mortarboard
+      text: Google Scholar
+      href: "https://scholar.google.com/citations?hl=zh-CN&user=wFvahogAAAAJ"
+    - icon: github
+      text: GitHub
+      href: "https://github.com/Bowen-stat"
+    - icon: file-earmark-pdf
+      text: Curriculum Vitae
+      href: cv.qmd
+---
+
+## About Me
+
+Welcome to my personal website!
+
+My research interests lie primarily in high-dimensional statistics, deep learning, transfer learning and online learning.
+
+I am particularly interested in developing efficient statistical testing methodology and computational algorithms for complex and high-dimensional data.
+
+## Research Interests
+
+-   High-dimensional inference
+-   Graphical Models
+-   Computational Statistics
+-   Deep learning
+-   Online learning
+-   Transfer learning
+
+## Education
+
+**Ph.D. in Statistics**
+
+Shanghai Jiao Tong University
+
+**B.S. in Statistics**
+
+Hunan University
+
+## News
+
+::: news
+-   **\[September 2026\]** Our paper, "[Testing High-Dimensional Effects in Quantile Regression with High-Dimensional Confounding: A Decorrelated Approach](https://doi.org/10.1080/07350015.2026.2737286)", has been accepted for publication in the **Journal of Business & Economic Statistics (JBES)**.
+
+-   **\[July 2026\]** Our paper, "[Statistical inference on kurtosis of elliptical distributions](https://doi.org/10.1080/10485252.2026.2724822)", has been accepted for publication in the **Journal of Nonparametric Statistics (JNS)**.
+:::

@@ -1,0 +1,33 @@
+---
+title: "Software"
+---
+
+## R Packages
+
+::: software
+### KurtosisICM
+
+Efficient estimation and statistical inference for kurtosis in independent component models.
+
+[{{< fa brands github >}} GitHub](https://github.com/Bowen-stat/KurtosisICM)
+
+**Installation**
+
+``` r
+devtools::install_github("Bowen-stat/KurtosisICM")
+```
+:::
+
+::: software
+### TestSQR
+
+Hypothesis testing for high-dimensional quantile regression models in the presence of high-dimensional nuisance parameters.
+
+[{{< fa brands github >}} GitHub](https://github.com/Bowen-stat/TestSQR)
+
+**Installation**
+
+``` r
+devtools::install_github("Bowen-stat/TestSQR")
+```
+:::

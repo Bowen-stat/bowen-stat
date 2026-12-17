@@ -1,0 +1,47 @@
+---
+title: "Publications"
+---
+
+## Published Papers
+
+::: publication
+**Testing high-dimensional effects in quantile regression with high-dimensional confounding: A decorrelated approach**
+
+**Bowen Zhou**, Heng Peng, Peirong Xu\*.
+
+*Journal of Business & Economic Statistics*, 2026, 1–84.
+:::
+
+::: publication
+**Statistical inference on kurtosis of elliptical distributions**
+
+**Bowen Zhou**, Peirong Xu, Cheng Wang\*.
+
+*Journal of Nonparametric Statistics*, 2026, 1–23.
+:::
+
+::: publication
+**Statistical inference on kurtosis of independent component model**
+
+**Bowen Zhou**, Hantao Chen, Cheng Wang\*.
+
+*Random Matrices: Theory and Applications*, 2024, 13(04), 2450018.
+:::
+
+::: publication
+**Exponential synchronization of dynamical complex networks via random impulsive scheme**
+
+**Bowen Zhou**, Xiaobao Shu\*, Fei Xu, Fengyu Yang, Ya Wang.
+
+*Nonlinear Analysis: Modelling and Control*, 2024, 29(4), 816–832.
+:::
+
+## Working Papers
+
+::: publication
+**An efficient algorithm for penalized quadratic Cox proportional hazard models in high-dimensional survival data**
+
+Major revision at *Computational Statistics & Data Analysis*.
+:::
+
+*Note: \* denotes the corresponding author.*

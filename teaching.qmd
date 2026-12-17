@@ -1,0 +1,25 @@
+---
+title: "Teaching"
+---
+
+## Teaching Experience
+
+I have served as a teaching assistant for the following courses:
+
+::: teaching
+### Mathematical Statistics
+
+Teaching Assistant · 4 semesters
+:::
+
+::: teaching
+### Statistical Software and Algorithms
+
+Teaching Assistant · 2 semesters
+:::
+
+::: teaching
+### Fundamentals of Mathematical Statistics (Honors Course)
+
+Teaching Assistant
+:::

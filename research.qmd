@@ -1,0 +1,19 @@
+---
+title: "Research"
+---
+
+## High-dimensional Statistics
+
+Statistical inference and variable selection for high-dimensional data.
+
+## Graphical Models
+
+Estimation and inference of high-dimensional graphical models.
+
+## Multivariate Analysis
+
+Robust statistical methods and multivariate distributions.
+
+## Computational Statistics
+
+Development of efficient algorithms for large-scale statistical problems.
