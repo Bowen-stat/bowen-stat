@@ -44,4 +44,10 @@ title: "Publications"
 Major revision at *Computational Statistics & Data Analysis*.
 :::
 
+::: publication
+**Inference for composite quantile-based two-part nonlinear models with application to medical expenditures**
+
+Under review at *Statistical Theory and Related Fields*.
+:::
+
 *Note: \* denotes the corresponding author.*
